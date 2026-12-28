@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout Code') {
             steps {
                 git branch: 'main',
-                url: 'YOUR_GITHUB_REPOSITORY_URL'
+                url: 'https://github.com/poovizhipugalendhi/ci-demo.git'
             }
         }
 
